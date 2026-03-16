@@ -1,0 +1,2142 @@
+{
+    "report_type": "Profiling",
+    "source_file": "silver_recarga_profiling.md",
+    "sections": [
+        {
+            "header": "🔑 Garantia de Unicidade: `silver/recarga`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "coluna": "CHAVE_TECNICA",
+                            "distintos": "95386289",
+                            "nulos": "0",
+                            "duplicados": "60694",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "0.06%",
+                            "cardinalidade": "ALTA"
+                        }
+                    ]
+                }
+            ],
+            "metadata": {
+                "Chave Técnica": "num_cpf, dat_insercao_credito, hor_insercao_credito",
+                "Tipo": "COMPOSTA"
+            }
+        },
+        {
+            "header": "🚩 Diagnóstico e Observações Técnicas",
+            "content": [
+                {
+                    "type": "text",
+                    "data": "⚠️ Deduplicação Necessária: Encontrados 60.694 (0.06%) duplicados reais.\n\n---"
+                }
+            ]
+        },
+        {
+            "header": "📊 Schema e Estatísticas: `silver/recarga`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "column_name": "num_cpf",
+                            "column_type": "VARCHAR",
+                            "distintos": "2746295",
+                            "nulos": "0",
+                            "duplicados": "92700688",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "97.12%",
+                            "cardinalidade": "MEDIA"
+                        },
+                        {
+                            "column_name": "dw_num_ntc",
+                            "column_type": "VARCHAR",
+                            "distintos": "4144008",
+                            "nulos": "0",
+                            "duplicados": "91302975",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "95.66%",
+                            "cardinalidade": "MEDIA"
+                        },
+                        {
+                            "column_name": "dat_insercao_credito",
+                            "column_type": "DATE",
+                            "distintos": "538",
+                            "nulos": "0",
+                            "duplicados": "95446445",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "hor_insercao_credito",
+                            "column_type": "BIGINT",
+                            "distintos": "95082",
+                            "nulos": "0",
+                            "duplicados": "95351901",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "99.9%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "cod_canal_aquisicao",
+                            "column_type": "VARCHAR",
+                            "distintos": "133",
+                            "nulos": "0",
+                            "duplicados": "95446850",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dsc_canal_aquisicao",
+                            "column_type": "VARCHAR",
+                            "distintos": "123",
+                            "nulos": "0",
+                            "duplicados": "95446860",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dw_forma_pagamento",
+                            "column_type": "VARCHAR",
+                            "distintos": "2",
+                            "nulos": "0",
+                            "duplicados": "95446981",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dsc_forma_pagamento",
+                            "column_type": "VARCHAR",
+                            "distintos": "2",
+                            "nulos": "0",
+                            "duplicados": "95446981",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dw_instituicao",
+                            "column_type": "VARCHAR",
+                            "distintos": "129",
+                            "nulos": "0",
+                            "duplicados": "95446854",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dsc_instituicao",
+                            "column_type": "VARCHAR",
+                            "distintos": "134",
+                            "nulos": "0",
+                            "duplicados": "95446849",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dw_plano_tarifacao",
+                            "column_type": "VARCHAR",
+                            "distintos": "104",
+                            "nulos": "2105750",
+                            "duplicados": "95446879",
+                            "pct_nulos": "2.21%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dsc_plano_tarifacao",
+                            "column_type": "VARCHAR",
+                            "distintos": "79",
+                            "nulos": "0",
+                            "duplicados": "95446904",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "cod_plataforma_atu",
+                            "column_type": "VARCHAR",
+                            "distintos": "13",
+                            "nulos": "0",
+                            "duplicados": "95446970",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dsc_plataforma_atu",
+                            "column_type": "VARCHAR",
+                            "distintos": "13",
+                            "nulos": "0",
+                            "duplicados": "95446970",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "cod_promocao",
+                            "column_type": "VARCHAR",
+                            "distintos": "1",
+                            "nulos": "2105750",
+                            "duplicados": "95446982",
+                            "pct_nulos": "2.21%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dsc_promocao",
+                            "column_type": "VARCHAR",
+                            "distintos": "2",
+                            "nulos": "0",
+                            "duplicados": "95446981",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "cod_status_plataforma",
+                            "column_type": "VARCHAR",
+                            "distintos": "17",
+                            "nulos": "0",
+                            "duplicados": "95446966",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dsc_status_plataforma",
+                            "column_type": "VARCHAR",
+                            "distintos": "15",
+                            "nulos": "0",
+                            "duplicados": "95446968",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "cod_tecnologia_dw",
+                            "column_type": "VARCHAR",
+                            "distintos": "1",
+                            "nulos": "0",
+                            "duplicados": "95446982",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dsc_tecnologia",
+                            "column_type": "VARCHAR",
+                            "distintos": "1",
+                            "nulos": "0",
+                            "duplicados": "95446982",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "cod_tipo_credito",
+                            "column_type": "VARCHAR",
+                            "distintos": "2",
+                            "nulos": "0",
+                            "duplicados": "95446981",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dsc_tipo_credito",
+                            "column_type": "VARCHAR",
+                            "distintos": "2",
+                            "nulos": "0",
+                            "duplicados": "95446981",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dw_tipo_insercao",
+                            "column_type": "VARCHAR",
+                            "distintos": "11",
+                            "nulos": "0",
+                            "duplicados": "95446972",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dsc_tipo_insercao",
+                            "column_type": "VARCHAR",
+                            "distintos": "11",
+                            "nulos": "0",
+                            "duplicados": "95446972",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dw_tipo_recarga",
+                            "column_type": "VARCHAR",
+                            "distintos": "3",
+                            "nulos": "2105750",
+                            "duplicados": "95446980",
+                            "pct_nulos": "2.21%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dsc_tipo_recarga",
+                            "column_type": "VARCHAR",
+                            "distintos": "3",
+                            "nulos": "0",
+                            "duplicados": "95446980",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "cod_grupo_cartao",
+                            "column_type": "VARCHAR",
+                            "distintos": "240",
+                            "nulos": "0",
+                            "duplicados": "95446743",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dsc_grupo_cartao_wpp",
+                            "column_type": "VARCHAR",
+                            "distintos": "25",
+                            "nulos": "0",
+                            "duplicados": "95446958",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "dw_num_cliente",
+                            "column_type": "VARCHAR",
+                            "distintos": "6245708",
+                            "nulos": "0",
+                            "duplicados": "89201275",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "93.46%",
+                            "cardinalidade": "ALTA"
+                        },
+                        {
+                            "column_name": "flag_sos",
+                            "column_type": "BOOLEAN",
+                            "distintos": "2",
+                            "nulos": "0",
+                            "duplicados": "95446981",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "ind_metodo_pagamento",
+                            "column_type": "VARCHAR",
+                            "distintos": "2",
+                            "nulos": "0",
+                            "duplicados": "95446981",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "val_bonus",
+                            "column_type": "DOUBLE",
+                            "distintos": "65011",
+                            "nulos": "0",
+                            "duplicados": "95381972",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "99.93%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "val_credito_inserido",
+                            "column_type": "DOUBLE",
+                            "distintos": "4613",
+                            "nulos": "0",
+                            "duplicados": "95442370",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "val_real",
+                            "column_type": "DOUBLE",
+                            "distintos": "50763",
+                            "nulos": "0",
+                            "duplicados": "95396220",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "99.95%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "valor_sos",
+                            "column_type": "DOUBLE",
+                            "distintos": "5",
+                            "nulos": "88912618",
+                            "duplicados": "95446978",
+                            "pct_nulos": "93.15%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "ingestion_ts",
+                            "column_type": "TIMESTAMP WITH TIME ZONE",
+                            "distintos": "1",
+                            "nulos": "0",
+                            "duplicados": "95446982",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "run_id",
+                            "column_type": "BIGINT",
+                            "distintos": "1",
+                            "nulos": "0",
+                            "duplicados": "95446982",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        },
+                        {
+                            "column_name": "ano_mes",
+                            "column_type": "BIGINT",
+                            "distintos": "20",
+                            "nulos": "0",
+                            "duplicados": "95446963",
+                            "pct_nulos": "0.0%",
+                            "pct_duplicados": "100.0%",
+                            "cardinalidade": "BAIXA"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "📦 Volumetria: `silver/recarga`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "diretorio": "ano_mes=202310",
+                            "qtd_arquivos": "1",
+                            "registros": "4.183.529",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "115.16",
+                            "tamanho_descomprimido_mib": "251.17"
+                        },
+                        {
+                            "diretorio": "ano_mes=202311",
+                            "qtd_arquivos": "1",
+                            "registros": "4.154.299",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "115.5",
+                            "tamanho_descomprimido_mib": "249.94"
+                        },
+                        {
+                            "diretorio": "ano_mes=202312",
+                            "qtd_arquivos": "1",
+                            "registros": "4.441.681",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "121.41",
+                            "tamanho_descomprimido_mib": "267.17"
+                        },
+                        {
+                            "diretorio": "ano_mes=202401",
+                            "qtd_arquivos": "1",
+                            "registros": "4.239.814",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "117.17",
+                            "tamanho_descomprimido_mib": "255.34"
+                        },
+                        {
+                            "diretorio": "ano_mes=202402",
+                            "qtd_arquivos": "1",
+                            "registros": "4.255.167",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "117.62",
+                            "tamanho_descomprimido_mib": "256.26"
+                        },
+                        {
+                            "diretorio": "ano_mes=202403",
+                            "qtd_arquivos": "1",
+                            "registros": "4.737.973",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "129.5",
+                            "tamanho_descomprimido_mib": "285.33"
+                        },
+                        {
+                            "diretorio": "ano_mes=202404",
+                            "qtd_arquivos": "1",
+                            "registros": "4.642.953",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "127.67",
+                            "tamanho_descomprimido_mib": "278.07"
+                        },
+                        {
+                            "diretorio": "ano_mes=202405",
+                            "qtd_arquivos": "1",
+                            "registros": "4.824.433",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "133.72",
+                            "tamanho_descomprimido_mib": "289.53"
+                        },
+                        {
+                            "diretorio": "ano_mes=202406",
+                            "qtd_arquivos": "1",
+                            "registros": "4.890.073",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "133.97",
+                            "tamanho_descomprimido_mib": "291.05"
+                        },
+                        {
+                            "diretorio": "ano_mes=202407",
+                            "qtd_arquivos": "1",
+                            "registros": "5.261.577",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "145.28",
+                            "tamanho_descomprimido_mib": "314.28"
+                        },
+                        {
+                            "diretorio": "ano_mes=202408",
+                            "qtd_arquivos": "1",
+                            "registros": "5.562.251",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "151.71",
+                            "tamanho_descomprimido_mib": "331.23"
+                        },
+                        {
+                            "diretorio": "ano_mes=202409",
+                            "qtd_arquivos": "1",
+                            "registros": "5.516.156",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "151.93",
+                            "tamanho_descomprimido_mib": "328.92"
+                        },
+                        {
+                            "diretorio": "ano_mes=202410",
+                            "qtd_arquivos": "1",
+                            "registros": "6.485.048",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "173.21",
+                            "tamanho_descomprimido_mib": "386.76"
+                        },
+                        {
+                            "diretorio": "ano_mes=202411",
+                            "qtd_arquivos": "1",
+                            "registros": "6.805.308",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "183.01",
+                            "tamanho_descomprimido_mib": "406.93"
+                        },
+                        {
+                            "diretorio": "ano_mes=202412",
+                            "qtd_arquivos": "1",
+                            "registros": "6.933.990",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "185.26",
+                            "tamanho_descomprimido_mib": "413.93"
+                        },
+                        {
+                            "diretorio": "ano_mes=202501",
+                            "qtd_arquivos": "1",
+                            "registros": "6.373.215",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "169.76",
+                            "tamanho_descomprimido_mib": "380.11"
+                        },
+                        {
+                            "diretorio": "ano_mes=202502",
+                            "qtd_arquivos": "1",
+                            "registros": "6.038.001",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "160.36",
+                            "tamanho_descomprimido_mib": "359.64"
+                        },
+                        {
+                            "diretorio": "ano_mes=202503",
+                            "qtd_arquivos": "1",
+                            "registros": "6.101.515",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "160.27",
+                            "tamanho_descomprimido_mib": "363.74"
+                        },
+                        {
+                            "diretorio": "TOTAL",
+                            "qtd_arquivos": "18",
+                            "registros": "95.446.983",
+                            "colunas": "38",
+                            "tamanho_comprimido_mib": "2592.53",
+                            "tamanho_descomprimido_mib": "5709.41"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "📅 Range de Datas: `silver/recarga`",
+            "content": []
+        },
+        {
+            "header": "Coluna: `dat_insercao_credito`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "min": "2023-10-01T00:00:00.000000",
+                            "max": "2025-03-31T00:00:00.000000"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `ingestion_ts`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "min": "2026-03-03 07:19:55.937571+00:00",
+                            "max": "2026-03-03 07:19:55.937571+00:00"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "🔢 Range de Valores Numéricos: `silver/recarga`",
+            "content": []
+        },
+        {
+            "header": "Coluna: `hor_insercao_credito`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "min": "0",
+                            "max": "235959",
+                            "media": "108790"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `val_bonus`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "min": "-87895.2",
+                            "max": "95500",
+                            "media": "10350"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `val_credito_inserido`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "min": "0",
+                            "max": "25000",
+                            "media": "8.45"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `val_real`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "min": "-87895.2",
+                            "max": "95500",
+                            "media": "10358.4"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `valor_sos`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "min": "3",
+                            "max": "20",
+                            "media": "7.55"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "🔟 Distribuição de Valores (Top 10): `silver/recarga`",
+            "content": []
+        },
+        {
+            "header": "Coluna: `num_cpf`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "XYT9U8X778W",
+                            "qtd": "3922"
+                        },
+                        {
+                            "valor": "ZW797ZWZYT8",
+                            "qtd": "3292"
+                        },
+                        {
+                            "valor": "Z9YXUZYU7WX",
+                            "qtd": "2875"
+                        },
+                        {
+                            "valor": "Z9WWUTT77XZ",
+                            "qtd": "2806"
+                        },
+                        {
+                            "valor": "UUWUWZXX879",
+                            "qtd": "2804"
+                        },
+                        {
+                            "valor": "Z78YXX78YX7",
+                            "qtd": "2747"
+                        },
+                        {
+                            "valor": "ZX9YWXZT779",
+                            "qtd": "2501"
+                        },
+                        {
+                            "valor": "XZNYZZNU7ZN",
+                            "qtd": "2500"
+                        },
+                        {
+                            "valor": "X8YXWUN97XY",
+                            "qtd": "2497"
+                        },
+                        {
+                            "valor": "XYYTXUWTTXU",
+                            "qtd": "2456"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dw_num_ntc`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "648397569",
+                            "qtd": "2080"
+                        },
+                        {
+                            "valor": "652990493",
+                            "qtd": "1958"
+                        },
+                        {
+                            "valor": "667413637",
+                            "qtd": "1896"
+                        },
+                        {
+                            "valor": "729697471",
+                            "qtd": "1892"
+                        },
+                        {
+                            "valor": "664947860",
+                            "qtd": "1820"
+                        },
+                        {
+                            "valor": "739629381",
+                            "qtd": "1620"
+                        },
+                        {
+                            "valor": "643133488",
+                            "qtd": "1612"
+                        },
+                        {
+                            "valor": "763833967",
+                            "qtd": "1579"
+                        },
+                        {
+                            "valor": "104291891",
+                            "qtd": "1562"
+                        },
+                        {
+                            "valor": "748935078",
+                            "qtd": "1562"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dat_insercao_credito`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "2025-03-21",
+                            "qtd": "519941"
+                        },
+                        {
+                            "valor": "2025-02-21",
+                            "qtd": "433010"
+                        },
+                        {
+                            "valor": "2025-02-03",
+                            "qtd": "415436"
+                        },
+                        {
+                            "valor": "2024-12-04",
+                            "qtd": "414221"
+                        },
+                        {
+                            "valor": "2025-01-03",
+                            "qtd": "397080"
+                        },
+                        {
+                            "valor": "2025-03-03",
+                            "qtd": "396452"
+                        },
+                        {
+                            "valor": "2025-01-21",
+                            "qtd": "395683"
+                        },
+                        {
+                            "valor": "2024-12-21",
+                            "qtd": "374368"
+                        },
+                        {
+                            "valor": "2024-12-03",
+                            "qtd": "358450"
+                        },
+                        {
+                            "valor": "2025-02-22",
+                            "qtd": "352665"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `hor_insercao_credito`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "54211",
+                            "qtd": "9155"
+                        },
+                        {
+                            "valor": "54204",
+                            "qtd": "9142"
+                        },
+                        {
+                            "valor": "54207",
+                            "qtd": "9122"
+                        },
+                        {
+                            "valor": "54209",
+                            "qtd": "9095"
+                        },
+                        {
+                            "valor": "54208",
+                            "qtd": "9037"
+                        },
+                        {
+                            "valor": "54212",
+                            "qtd": "9019"
+                        },
+                        {
+                            "valor": "54203",
+                            "qtd": "8971"
+                        },
+                        {
+                            "valor": "54210",
+                            "qtd": "8957"
+                        },
+                        {
+                            "valor": "54205",
+                            "qtd": "8932"
+                        },
+                        {
+                            "valor": "54206",
+                            "qtd": "8902"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `cod_canal_aquisicao`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "-3",
+                            "qtd": "60194948"
+                        },
+                        {
+                            "valor": "16307",
+                            "qtd": "6667936"
+                        },
+                        {
+                            "valor": "-2",
+                            "qtd": "6175311"
+                        },
+                        {
+                            "valor": "17627",
+                            "qtd": "2328695"
+                        },
+                        {
+                            "valor": "17537",
+                            "qtd": "2249902"
+                        },
+                        {
+                            "valor": "16357",
+                            "qtd": "1269212"
+                        },
+                        {
+                            "valor": "16167",
+                            "qtd": "1100528"
+                        },
+                        {
+                            "valor": "16187",
+                            "qtd": "1058005"
+                        },
+                        {
+                            "valor": "15987",
+                            "qtd": "1042136"
+                        },
+                        {
+                            "valor": "17621",
+                            "qtd": "1008240"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dsc_canal_aquisicao`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "ni",
+                            "qtd": "60194948"
+                        },
+                        {
+                            "valor": "epay campanhas",
+                            "qtd": "6667936"
+                        },
+                        {
+                            "valor": "nd",
+                            "qtd": "6175311"
+                        },
+                        {
+                            "valor": "m4u/bemobi pix e 3ds",
+                            "qtd": "2328695"
+                        },
+                        {
+                            "valor": "dbr",
+                            "qtd": "2249902"
+                        },
+                        {
+                            "valor": "mercado pago",
+                            "qtd": "1269212"
+                        },
+                        {
+                            "valor": "rv 11",
+                            "qtd": "1100528"
+                        },
+                        {
+                            "valor": "rv 31 nac",
+                            "qtd": "1058005"
+                        },
+                        {
+                            "valor": "tendencia nac",
+                            "qtd": "1042136"
+                        },
+                        {
+                            "valor": "[rd] controle facil",
+                            "qtd": "1008240"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dw_forma_pagamento`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "-2",
+                            "qtd": "93341233"
+                        },
+                        {
+                            "valor": "10",
+                            "qtd": "2105750"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dsc_forma_pagamento`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "não determinado",
+                            "qtd": "93341233"
+                        },
+                        {
+                            "valor": "pagamento online",
+                            "qtd": "2105750"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dw_instituicao`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "-1",
+                            "qtd": "59879268"
+                        },
+                        {
+                            "valor": "14433",
+                            "qtd": "6715175"
+                        },
+                        {
+                            "valor": "-2",
+                            "qtd": "6584760"
+                        },
+                        {
+                            "valor": "14472",
+                            "qtd": "2317687"
+                        },
+                        {
+                            "valor": "14475",
+                            "qtd": "2205867"
+                        },
+                        {
+                            "valor": "14211",
+                            "qtd": "1283024"
+                        },
+                        {
+                            "valor": "14427",
+                            "qtd": "1063621"
+                        },
+                        {
+                            "valor": "14434",
+                            "qtd": "1047764"
+                        },
+                        {
+                            "valor": "13934",
+                            "qtd": "969163"
+                        },
+                        {
+                            "valor": "14452",
+                            "qtd": "932084"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dsc_instituicao`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "Não Mapeado (-1)",
+                            "qtd": "59879268"
+                        },
+                        {
+                            "valor": "epay campanhas",
+                            "qtd": "6715175"
+                        },
+                        {
+                            "valor": "Não Mapeado (-2)",
+                            "qtd": "6584760"
+                        },
+                        {
+                            "valor": "m4u/bemobi pix e 3ds",
+                            "qtd": "2317687"
+                        },
+                        {
+                            "valor": "dbr",
+                            "qtd": "2205867"
+                        },
+                        {
+                            "valor": "mercado pago",
+                            "qtd": "1283024"
+                        },
+                        {
+                            "valor": "rv 31 nac",
+                            "qtd": "1063621"
+                        },
+                        {
+                            "valor": "dbr nac",
+                            "qtd": "1047764"
+                        },
+                        {
+                            "valor": "cef/banco",
+                            "qtd": "969163"
+                        },
+                        {
+                            "valor": "[rd] controle facil",
+                            "qtd": "932084"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dw_plano_tarifacao`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "541200",
+                            "qtd": "51416783"
+                        },
+                        {
+                            "valor": "668900",
+                            "qtd": "13012367"
+                        },
+                        {
+                            "valor": "607690",
+                            "qtd": "11058684"
+                        },
+                        {
+                            "valor": "599100",
+                            "qtd": "7772458"
+                        },
+                        {
+                            "valor": "NULL",
+                            "qtd": "2105750"
+                        },
+                        {
+                            "valor": "369889",
+                            "qtd": "2012409"
+                        },
+                        {
+                            "valor": "567020",
+                            "qtd": "1908229"
+                        },
+                        {
+                            "valor": "393401",
+                            "qtd": "1794419"
+                        },
+                        {
+                            "valor": "606235",
+                            "qtd": "1034822"
+                        },
+                        {
+                            "valor": "608480",
+                            "qtd": "962877"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dsc_plano_tarifacao`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "prezao diario",
+                            "qtd": "59189241"
+                        },
+                        {
+                            "valor": "claro controle tradicional",
+                            "qtd": "13012367"
+                        },
+                        {
+                            "valor": "claro controle p",
+                            "qtd": "11058684"
+                        },
+                        {
+                            "valor": "Sem Descricao",
+                            "qtd": "2105750"
+                        },
+                        {
+                            "valor": "toda hora",
+                            "qtd": "2012409"
+                        },
+                        {
+                            "valor": "claro controle conectado",
+                            "qtd": "1908229"
+                        },
+                        {
+                            "valor": "fala mais brasil por chamada bonus",
+                            "qtd": "1794419"
+                        },
+                        {
+                            "valor": "pre pago jonava 1 - 15",
+                            "qtd": "1034822"
+                        },
+                        {
+                            "valor": "claro controle p - facil",
+                            "qtd": "962877"
+                        },
+                        {
+                            "valor": "pre pago jonava 16 - 30",
+                            "qtd": "553933"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `cod_plataforma_atu`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "PREPG",
+                            "qtd": "64624116"
+                        },
+                        {
+                            "valor": "AUTOC",
+                            "qtd": "26833544"
+                        },
+                        {
+                            "valor": "FLEXD",
+                            "qtd": "2036824"
+                        },
+                        {
+                            "valor": "CTLFC",
+                            "qtd": "1915552"
+                        },
+                        {
+                            "valor": "POSPG",
+                            "qtd": "33641"
+                        },
+                        {
+                            "valor": "MVNOD",
+                            "qtd": "2012"
+                        },
+                        {
+                            "valor": "POSRI",
+                            "qtd": "511"
+                        },
+                        {
+                            "valor": "POSTL",
+                            "qtd": "368"
+                        },
+                        {
+                            "valor": "POSBL",
+                            "qtd": "280"
+                        },
+                        {
+                            "valor": "PRECN",
+                            "qtd": "53"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dsc_plataforma_atu`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "pré pago",
+                            "qtd": "64624116"
+                        },
+                        {
+                            "valor": "controle",
+                            "qtd": "26833544"
+                        },
+                        {
+                            "valor": "pré pago flex digital",
+                            "qtd": "2036824"
+                        },
+                        {
+                            "valor": "controle facil",
+                            "qtd": "1915552"
+                        },
+                        {
+                            "valor": "pós pago",
+                            "qtd": "33641"
+                        },
+                        {
+                            "valor": "parceiros mvno digital",
+                            "qtd": "2012"
+                        },
+                        {
+                            "valor": "pós pago rio (apple watch)",
+                            "qtd": "511"
+                        },
+                        {
+                            "valor": "telemetria",
+                            "qtd": "368"
+                        },
+                        {
+                            "valor": "pós pago banda larga",
+                            "qtd": "280"
+                        },
+                        {
+                            "valor": "pré pago chip de nicho",
+                            "qtd": "53"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `cod_promocao`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "-1",
+                            "qtd": "93341233"
+                        },
+                        {
+                            "valor": "NULL",
+                            "qtd": "2105750"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dsc_promocao`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "Não Mapeado (-1)",
+                            "qtd": "93341233"
+                        },
+                        {
+                            "valor": "Sem Descricao",
+                            "qtd": "2105750"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `cod_status_plataforma`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "A",
+                            "qtd": "91082403"
+                        },
+                        {
+                            "valor": "ZB1",
+                            "qtd": "4290259"
+                        },
+                        {
+                            "valor": "ZB2",
+                            "qtd": "35381"
+                        },
+                        {
+                            "valor": "-3",
+                            "qtd": "29383"
+                        },
+                        {
+                            "valor": "NDF",
+                            "qtd": "4487"
+                        },
+                        {
+                            "valor": "COL",
+                            "qtd": "2543"
+                        },
+                        {
+                            "valor": "PRE",
+                            "qtd": "674"
+                        },
+                        {
+                            "valor": "C",
+                            "qtd": "583"
+                        },
+                        {
+                            "valor": "ST",
+                            "qtd": "392"
+                        },
+                        {
+                            "valor": "U",
+                            "qtd": "287"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dsc_status_plataforma`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "ativo",
+                            "qtd": "91082403"
+                        },
+                        {
+                            "valor": "expirado 1",
+                            "qtd": "4290259"
+                        },
+                        {
+                            "valor": "expirado 2",
+                            "qtd": "35381"
+                        },
+                        {
+                            "valor": "nao informado",
+                            "qtd": "29383"
+                        },
+                        {
+                            "valor": "status nao definido",
+                            "qtd": "4487"
+                        },
+                        {
+                            "valor": "cooling",
+                            "qtd": "2543"
+                        },
+                        {
+                            "valor": "pré-ativo",
+                            "qtd": "674"
+                        },
+                        {
+                            "valor": "desconectado",
+                            "qtd": "583"
+                        },
+                        {
+                            "valor": "suspensão temporária",
+                            "qtd": "392"
+                        },
+                        {
+                            "valor": "Sem Correspondência (U)",
+                            "qtd": "287"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `cod_tecnologia_dw`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "GSM",
+                            "qtd": "95446983"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dsc_tecnologia`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "gsm",
+                            "qtd": "95446983"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `cod_tipo_credito`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "PE",
+                            "qtd": "95446966"
+                        },
+                        {
+                            "valor": "CV",
+                            "qtd": "17"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dsc_tipo_credito`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "online",
+                            "qtd": "95446966"
+                        },
+                        {
+                            "valor": "pin eletronico",
+                            "qtd": "17"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dw_tipo_insercao`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "-2",
+                            "qtd": "88790368"
+                        },
+                        {
+                            "valor": "3",
+                            "qtd": "2738542"
+                        },
+                        {
+                            "valor": "21",
+                            "qtd": "2736570"
+                        },
+                        {
+                            "valor": "19",
+                            "qtd": "649734"
+                        },
+                        {
+                            "valor": "99",
+                            "qtd": "531445"
+                        },
+                        {
+                            "valor": "18",
+                            "qtd": "108"
+                        },
+                        {
+                            "valor": "22",
+                            "qtd": "82"
+                        },
+                        {
+                            "valor": "4",
+                            "qtd": "73"
+                        },
+                        {
+                            "valor": "1",
+                            "qtd": "34"
+                        },
+                        {
+                            "valor": "10",
+                            "qtd": "26"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dsc_tipo_insercao`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "não determinado",
+                            "qtd": "88790368"
+                        },
+                        {
+                            "valor": "pag. virtual",
+                            "qtd": "2738542"
+                        },
+                        {
+                            "valor": "Sem Correspondência (21)",
+                            "qtd": "2736570"
+                        },
+                        {
+                            "valor": "bônus dedicadas 4 e 5",
+                            "qtd": "649734"
+                        },
+                        {
+                            "valor": "Sem Correspondência (99)",
+                            "qtd": "531445"
+                        },
+                        {
+                            "valor": "bônus dedicadas 3",
+                            "qtd": "108"
+                        },
+                        {
+                            "valor": "Sem Correspondência (22)",
+                            "qtd": "82"
+                        },
+                        {
+                            "valor": "franquia claro controle",
+                            "qtd": "73"
+                        },
+                        {
+                            "valor": "pag. cartão físico",
+                            "qtd": "34"
+                        },
+                        {
+                            "valor": "pacote torpedo dacc",
+                            "qtd": "26"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dw_tipo_recarga`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "-2",
+                            "qtd": "88790368"
+                        },
+                        {
+                            "valor": "2",
+                            "qtd": "4550792"
+                        },
+                        {
+                            "valor": "NULL",
+                            "qtd": "2105750"
+                        },
+                        {
+                            "valor": "1",
+                            "qtd": "73"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dsc_tipo_recarga`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "não determinado",
+                            "qtd": "88790368"
+                        },
+                        {
+                            "valor": "adicional do claro controle",
+                            "qtd": "4550792"
+                        },
+                        {
+                            "valor": "Sem Descricao",
+                            "qtd": "2105750"
+                        },
+                        {
+                            "valor": "franquia do claro controle",
+                            "qtd": "73"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `cod_grupo_cartao`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "UB",
+                            "qtd": "11706280"
+                        },
+                        {
+                            "valor": "WT",
+                            "qtd": "10796364"
+                        },
+                        {
+                            "valor": "PY",
+                            "qtd": "8741808"
+                        },
+                        {
+                            "valor": "I8",
+                            "qtd": "6003035"
+                        },
+                        {
+                            "valor": "UD",
+                            "qtd": "5983837"
+                        },
+                        {
+                            "valor": "UC",
+                            "qtd": "4248656"
+                        },
+                        {
+                            "valor": "IW",
+                            "qtd": "4193669"
+                        },
+                        {
+                            "valor": "-2",
+                            "qtd": "3552885"
+                        },
+                        {
+                            "valor": "G6",
+                            "qtd": "3531886"
+                        },
+                        {
+                            "valor": "AX",
+                            "qtd": "3276544"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dsc_grupo_cartao_wpp`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "NaoSeAplica",
+                            "qtd": "57255161"
+                        },
+                        {
+                            "valor": "Rec.Online",
+                            "qtd": "27752342"
+                        },
+                        {
+                            "valor": "AtivPromocao",
+                            "qtd": "6003039"
+                        },
+                        {
+                            "valor": "-2",
+                            "qtd": "3552885"
+                        },
+                        {
+                            "valor": "ForcaZB2",
+                            "qtd": "531445"
+                        },
+                        {
+                            "valor": "ChipPre+R$30",
+                            "qtd": "301329"
+                        },
+                        {
+                            "valor": "ChipPre+R$25",
+                            "qtd": "49999"
+                        },
+                        {
+                            "valor": "Pl. Controle",
+                            "qtd": "241"
+                        },
+                        {
+                            "valor": "PCT LDN ILIM",
+                            "qtd": "227"
+                        },
+                        {
+                            "valor": "Pacote SMS",
+                            "qtd": "134"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `dw_num_cliente`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "-2",
+                            "qtd": "13889"
+                        },
+                        {
+                            "valor": "1139798979",
+                            "qtd": "2066"
+                        },
+                        {
+                            "valor": "1145635585",
+                            "qtd": "1958"
+                        },
+                        {
+                            "valor": "1389495657",
+                            "qtd": "1892"
+                        },
+                        {
+                            "valor": "1164497165",
+                            "qtd": "1889"
+                        },
+                        {
+                            "valor": "1161777754",
+                            "qtd": "1816"
+                        },
+                        {
+                            "valor": "1403189723",
+                            "qtd": "1620"
+                        },
+                        {
+                            "valor": "1437681817",
+                            "qtd": "1579"
+                        },
+                        {
+                            "valor": "1189777104",
+                            "qtd": "1562"
+                        },
+                        {
+                            "valor": "1415985368",
+                            "qtd": "1562"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `flag_sos`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "false",
+                            "qtd": "88912618"
+                        },
+                        {
+                            "valor": "true",
+                            "qtd": "6534365"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `ind_metodo_pagamento`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "A",
+                            "qtd": "95446935"
+                        },
+                        {
+                            "valor": "M",
+                            "qtd": "48"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `val_bonus`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "0",
+                            "qtd": "48157051"
+                        },
+                        {
+                            "valor": "1",
+                            "qtd": "11301904"
+                        },
+                        {
+                            "valor": "-1",
+                            "qtd": "9771348"
+                        },
+                        {
+                            "valor": "84300",
+                            "qtd": "5466967"
+                        },
+                        {
+                            "valor": "80500",
+                            "qtd": "2940966"
+                        },
+                        {
+                            "valor": "390",
+                            "qtd": "2155548"
+                        },
+                        {
+                            "valor": "10000",
+                            "qtd": "2030542"
+                        },
+                        {
+                            "valor": "42200",
+                            "qtd": "1478552"
+                        },
+                        {
+                            "valor": "-2",
+                            "qtd": "1418840"
+                        },
+                        {
+                            "valor": "21100",
+                            "qtd": "1330049"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `val_credito_inserido`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "0",
+                            "qtd": "58970227"
+                        },
+                        {
+                            "valor": "20",
+                            "qtd": "12120647"
+                        },
+                        {
+                            "valor": "30",
+                            "qtd": "6051425"
+                        },
+                        {
+                            "valor": "25",
+                            "qtd": "4262993"
+                        },
+                        {
+                            "valor": "5",
+                            "qtd": "3953924"
+                        },
+                        {
+                            "valor": "15",
+                            "qtd": "2950491"
+                        },
+                        {
+                            "valor": "10",
+                            "qtd": "1890169"
+                        },
+                        {
+                            "valor": "35",
+                            "qtd": "1221308"
+                        },
+                        {
+                            "valor": "40",
+                            "qtd": "702905"
+                        },
+                        {
+                            "valor": "12",
+                            "qtd": "633088"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `val_real`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "0",
+                            "qtd": "13941077"
+                        },
+                        {
+                            "valor": "20",
+                            "qtd": "12221954"
+                        },
+                        {
+                            "valor": "1",
+                            "qtd": "11831031"
+                        },
+                        {
+                            "valor": "-1",
+                            "qtd": "10237850"
+                        },
+                        {
+                            "valor": "30",
+                            "qtd": "6407407"
+                        },
+                        {
+                            "valor": "84300",
+                            "qtd": "5466967"
+                        },
+                        {
+                            "valor": "5",
+                            "qtd": "4431244"
+                        },
+                        {
+                            "valor": "25",
+                            "qtd": "4331212"
+                        },
+                        {
+                            "valor": "80500",
+                            "qtd": "3139399"
+                        },
+                        {
+                            "valor": "15",
+                            "qtd": "3097092"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `valor_sos`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "NULL",
+                            "qtd": "88912618"
+                        },
+                        {
+                            "valor": "5.0",
+                            "qtd": "4092453"
+                        },
+                        {
+                            "valor": "10.0",
+                            "qtd": "1629253"
+                        },
+                        {
+                            "valor": "20.0",
+                            "qtd": "366641"
+                        },
+                        {
+                            "valor": "15.0",
+                            "qtd": "324681"
+                        },
+                        {
+                            "valor": "3.0",
+                            "qtd": "121337"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `ingestion_ts`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "2026-03-03 07:19:55.937571+00",
+                            "qtd": "95446983"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `run_id`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "20260303",
+                            "qtd": "95446983"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "header": "Coluna: `ano_mes`",
+            "content": [
+                {
+                    "type": "table",
+                    "data": [
+                        {
+                            "valor": "202412",
+                            "qtd": "6933990"
+                        },
+                        {
+                            "valor": "202411",
+                            "qtd": "6805308"
+                        },
+                        {
+                            "valor": "202410",
+                            "qtd": "6485048"
+                        },
+                        {
+                            "valor": "202501",
+                            "qtd": "6373215"
+                        },
+                        {
+                            "valor": "202503",
+                            "qtd": "6101515"
+                        },
+                        {
+                            "valor": "202502",
+                            "qtd": "6038001"
+                        },
+                        {
+                            "valor": "202408",
+                            "qtd": "5562251"
+                        },
+                        {
+                            "valor": "202409",
+                            "qtd": "5516156"
+                        },
+                        {
+                            "valor": "202407",
+                            "qtd": "5261577"
+                        },
+                        {
+                            "valor": "202406",
+                            "qtd": "4890073"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "title": "Relatório de Profiling: `silver/recarga` - `20260303`"
+}

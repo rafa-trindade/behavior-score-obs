@@ -1,0 +1,318 @@
+{
+    "report_type": "OCI_BUCKET_FOLDER_SUMMARY",
+    "updated_at": "2026-03-15T15:00:07.035071",
+    "bucket_report": {
+        "bucket_name": "lake",
+        "total_bucket_size_gb": 26.11,
+        "folders": [
+            {
+                "folder_path": "raw/atraso/",
+                "parent_folder": "raw",
+                "folder_name": "atraso",
+                "total_size_gb": 4.21,
+                "numero_de_objetos": 10,
+                "media_tamanho_mb": 430.8,
+                "maior_arquivo_gb": 0.42,
+                "ultima_atualizacao": "2026-02-16T15:15:29.800000+00:00",
+                "percentual_bucket": 16.11
+            },
+            {
+                "folder_path": "bronze/atraso/",
+                "parent_folder": "bronze",
+                "folder_name": "atraso",
+                "total_size_gb": 3.52,
+                "numero_de_objetos": 18,
+                "media_tamanho_mb": 199.97,
+                "maior_arquivo_gb": 0.5,
+                "ultima_atualizacao": "2026-03-03T05:27:26.083000+00:00",
+                "percentual_bucket": 13.46
+            },
+            {
+                "folder_path": "silver/atraso/",
+                "parent_folder": "silver",
+                "folder_name": "atraso",
+                "total_size_gb": 3.49,
+                "numero_de_objetos": 18,
+                "media_tamanho_mb": 198.72,
+                "maior_arquivo_gb": 0.49,
+                "ultima_atualizacao": "2026-03-03T05:38:04.122000+00:00",
+                "percentual_bucket": 13.38
+            },
+            {
+                "folder_path": "raw/recarga/",
+                "parent_folder": "raw",
+                "folder_name": "recarga",
+                "total_size_gb": 3.03,
+                "numero_de_objetos": 10,
+                "media_tamanho_mb": 310.44,
+                "maior_arquivo_gb": 0.3,
+                "ultima_atualizacao": "2026-02-16T15:53:48.750000+00:00",
+                "percentual_bucket": 11.61
+            },
+            {
+                "folder_path": "silver/recarga/",
+                "parent_folder": "silver",
+                "folder_name": "recarga",
+                "total_size_gb": 2.54,
+                "numero_de_objetos": 18,
+                "media_tamanho_mb": 144.56,
+                "maior_arquivo_gb": 0.18,
+                "ultima_atualizacao": "2026-03-03T05:46:55.387000+00:00",
+                "percentual_bucket": 9.73
+            },
+            {
+                "folder_path": "bronze/recarga/",
+                "parent_folder": "bronze",
+                "folder_name": "recarga",
+                "total_size_gb": 2.3,
+                "numero_de_objetos": 18,
+                "media_tamanho_mb": 131.08,
+                "maior_arquivo_gb": 0.17,
+                "ultima_atualizacao": "2026-03-03T05:30:14.178000+00:00",
+                "percentual_bucket": 8.83
+            },
+            {
+                "folder_path": "raw/pagamento/",
+                "parent_folder": "raw",
+                "folder_name": "pagamento",
+                "total_size_gb": 2.07,
+                "numero_de_objetos": 10,
+                "media_tamanho_mb": 211.56,
+                "maior_arquivo_gb": 0.21,
+                "ultima_atualizacao": "2026-02-16T15:31:27.419000+00:00",
+                "percentual_bucket": 7.91
+            },
+            {
+                "folder_path": "silver/pagamento/",
+                "parent_folder": "silver",
+                "folder_name": "pagamento",
+                "total_size_gb": 1.78,
+                "numero_de_objetos": 18,
+                "media_tamanho_mb": 101.09,
+                "maior_arquivo_gb": 0.23,
+                "ultima_atualizacao": "2026-03-03T05:41:23.586000+00:00",
+                "percentual_bucket": 6.81
+            },
+            {
+                "folder_path": "bronze/pagamento/",
+                "parent_folder": "bronze",
+                "folder_name": "pagamento",
+                "total_size_gb": 1.77,
+                "numero_de_objetos": 18,
+                "media_tamanho_mb": 100.88,
+                "maior_arquivo_gb": 0.23,
+                "ultima_atualizacao": "2026-03-03T05:28:56.535000+00:00",
+                "percentual_bucket": 6.79
+            },
+            {
+                "folder_path": "gold/abt_base_cmv/",
+                "parent_folder": "gold",
+                "folder_name": "abt_base_cmv",
+                "total_size_gb": 0.34,
+                "numero_de_objetos": 6,
+                "media_tamanho_mb": 58.16,
+                "maior_arquivo_gb": 0.06,
+                "ultima_atualizacao": "2026-03-03T05:51:48.420000+00:00",
+                "percentual_bucket": 1.31
+            },
+            {
+                "folder_path": "gold/abt_model_features/",
+                "parent_folder": "gold",
+                "folder_name": "abt_model_features",
+                "total_size_gb": 0.21,
+                "numero_de_objetos": 7,
+                "media_tamanho_mb": 30.94,
+                "maior_arquivo_gb": 0.04,
+                "ultima_atualizacao": "2026-03-03T05:52:09.203000+00:00",
+                "percentual_bucket": 0.81
+            },
+            {
+                "folder_path": "gold/abt_base_prod/",
+                "parent_folder": "gold",
+                "folder_name": "abt_base_prod",
+                "total_size_gb": 0.14,
+                "numero_de_objetos": 6,
+                "media_tamanho_mb": 23.43,
+                "maior_arquivo_gb": 0.02,
+                "ultima_atualizacao": "2026-03-01T12:23:57.950000+00:00",
+                "percentual_bucket": 0.53
+            },
+            {
+                "folder_path": "bronze/telco/",
+                "parent_folder": "bronze",
+                "folder_name": "telco",
+                "total_size_gb": 0.09,
+                "numero_de_objetos": 6,
+                "media_tamanho_mb": 15.71,
+                "maior_arquivo_gb": 0.02,
+                "ultima_atualizacao": "2026-03-03T05:31:07.100000+00:00",
+                "percentual_bucket": 0.35
+            },
+            {
+                "folder_path": "silver/telco/",
+                "parent_folder": "silver",
+                "folder_name": "telco",
+                "total_size_gb": 0.09,
+                "numero_de_objetos": 6,
+                "media_tamanho_mb": 15.72,
+                "maior_arquivo_gb": 0.02,
+                "ultima_atualizacao": "2026-03-03T05:47:35.900000+00:00",
+                "percentual_bucket": 0.35
+            },
+            {
+                "folder_path": "bronze/dados_cadastrais/",
+                "parent_folder": "bronze",
+                "folder_name": "dados_cadastrais",
+                "total_size_gb": 0.08,
+                "numero_de_objetos": 6,
+                "media_tamanho_mb": 13.03,
+                "maior_arquivo_gb": 0.01,
+                "ultima_atualizacao": "2026-03-03T05:27:45.939000+00:00",
+                "percentual_bucket": 0.29
+            },
+            {
+                "folder_path": "raw/telco/",
+                "parent_folder": "raw",
+                "folder_name": "telco",
+                "total_size_gb": 0.08,
+                "numero_de_objetos": 1,
+                "media_tamanho_mb": 83.62,
+                "maior_arquivo_gb": 0.08,
+                "ultima_atualizacao": "2026-02-16T15:54:59.889000+00:00",
+                "percentual_bucket": 0.31
+            },
+            {
+                "folder_path": "silver/dados_cadastrais/",
+                "parent_folder": "silver",
+                "folder_name": "dados_cadastrais",
+                "total_size_gb": 0.08,
+                "numero_de_objetos": 6,
+                "media_tamanho_mb": 13.04,
+                "maior_arquivo_gb": 0.01,
+                "ultima_atualizacao": "2026-03-03T05:38:24.641000+00:00",
+                "percentual_bucket": 0.29
+            },
+            {
+                "folder_path": "raw/dados_cadastrais/",
+                "parent_folder": "raw",
+                "folder_name": "dados_cadastrais",
+                "total_size_gb": 0.07,
+                "numero_de_objetos": 1,
+                "media_tamanho_mb": 74.68,
+                "maior_arquivo_gb": 0.07,
+                "ultima_atualizacao": "2026-02-16T15:16:02.984000+00:00",
+                "percentual_bucket": 0.28
+            },
+            {
+                "folder_path": "bronze/score_bureau_movel/",
+                "parent_folder": "bronze",
+                "folder_name": "score_bureau_movel",
+                "total_size_gb": 0.04,
+                "numero_de_objetos": 6,
+                "media_tamanho_mb": 6.45,
+                "maior_arquivo_gb": 0.01,
+                "ultima_atualizacao": "2026-03-03T05:30:55.478000+00:00",
+                "percentual_bucket": 0.14
+            },
+            {
+                "folder_path": "raw/recarga_dim/",
+                "parent_folder": "raw",
+                "folder_name": "recarga_dim",
+                "total_size_gb": 0.04,
+                "numero_de_objetos": 11,
+                "media_tamanho_mb": 4.18,
+                "maior_arquivo_gb": 0.04,
+                "ultima_atualizacao": "2026-02-16T15:54:09.435000+00:00",
+                "percentual_bucket": 0.17
+            },
+            {
+                "folder_path": "raw/score_bureau_movel/",
+                "parent_folder": "raw",
+                "folder_name": "score_bureau_movel",
+                "total_size_gb": 0.04,
+                "numero_de_objetos": 1,
+                "media_tamanho_mb": 38.62,
+                "maior_arquivo_gb": 0.04,
+                "ultima_atualizacao": "2026-02-16T15:54:25.248000+00:00",
+                "percentual_bucket": 0.14
+            },
+            {
+                "folder_path": "silver/score_bureau_movel/",
+                "parent_folder": "silver",
+                "folder_name": "score_bureau_movel",
+                "total_size_gb": 0.04,
+                "numero_de_objetos": 6,
+                "media_tamanho_mb": 6.46,
+                "maior_arquivo_gb": 0.01,
+                "ultima_atualizacao": "2026-03-03T05:47:11.847000+00:00",
+                "percentual_bucket": 0.14
+            },
+            {
+                "folder_path": "gold/labels_fpd_bureau/",
+                "parent_folder": "gold",
+                "folder_name": "labels_fpd_bureau",
+                "total_size_gb": 0.02,
+                "numero_de_objetos": 6,
+                "media_tamanho_mb": 3.83,
+                "maior_arquivo_gb": 0.0,
+                "ultima_atualizacao": "2026-03-03T05:50:35.027000+00:00",
+                "percentual_bucket": 0.09
+            },
+            {
+                "folder_path": "observability/reports/",
+                "parent_folder": "observability",
+                "folder_name": "reports",
+                "total_size_gb": 0.02,
+                "numero_de_objetos": 156,
+                "media_tamanho_mb": 0.15,
+                "maior_arquivo_gb": 0.0,
+                "ultima_atualizacao": "2026-03-05T04:33:44.347000+00:00",
+                "percentual_bucket": 0.09
+            },
+            {
+                "folder_path": "gold/labels_fpd/",
+                "parent_folder": "gold",
+                "folder_name": "labels_fpd",
+                "total_size_gb": 0.01,
+                "numero_de_objetos": 6,
+                "media_tamanho_mb": 1.98,
+                "maior_arquivo_gb": 0.0,
+                "ultima_atualizacao": "2026-03-01T12:20:44.082000+00:00",
+                "percentual_bucket": 0.04
+            },
+            {
+                "folder_path": "bronze/atraso_dim/",
+                "parent_folder": "bronze",
+                "folder_name": "atraso_dim",
+                "total_size_gb": 0.0,
+                "numero_de_objetos": 1,
+                "media_tamanho_mb": 0.0,
+                "maior_arquivo_gb": 0.0,
+                "ultima_atualizacao": "2026-02-16T15:59:03.969000+00:00",
+                "percentual_bucket": 0.0
+            },
+            {
+                "folder_path": "bronze/recarga_dim/",
+                "parent_folder": "bronze",
+                "folder_name": "recarga_dim",
+                "total_size_gb": 0.0,
+                "numero_de_objetos": 11,
+                "media_tamanho_mb": 0.26,
+                "maior_arquivo_gb": 0.0,
+                "ultima_atualizacao": "2026-02-16T16:02:07.097000+00:00",
+                "percentual_bucket": 0.01
+            },
+            {
+                "folder_path": "raw/atraso_dim/",
+                "parent_folder": "raw",
+                "folder_name": "atraso_dim",
+                "total_size_gb": 0.0,
+                "numero_de_objetos": 1,
+                "media_tamanho_mb": 0.0,
+                "maior_arquivo_gb": 0.0,
+                "ultima_atualizacao": "2026-02-16T15:15:29.981000+00:00",
+                "percentual_bucket": 0.0
+            }
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "report_type": "OCI_INSTANCE_STATUS",
+    "updated_at": "2026-03-15T15:00:06.677949",
+    "total_instances": 1,
+    "instances": [
+        {
+            "display_name": "squad3-core-engine",
+            "instance_id": "ocid1.instance.oc1.sa-saopaulo-1.antxeljrcyi6lyqcjwmqetqgfp4srgdbmozrpxop4pwtuiihtvsbosdizjea",
+            "lifecycle_state": "RUNNING",
+            "shape": "VM.Standard.E3.Flex",
+            "ocpus": 8.0,
+            "memory_gb": 64.0,
+            "region": "sa-saopaulo-1",
+            "availability_domain": "XKtt:SA-SAOPAULO-1-AD-1",
+            "time_created": "2026-02-13T23:15:46.620000+00:00"
+        }
+    ]
+}
